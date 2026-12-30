@@ -37,6 +37,14 @@ npm run dev
 
 The frontend uses the backend API at `http://localhost:5000/api`.
 
+## Deployment
+
+Deploy the backend and MySQL database on Railway, then deploy the frontend on Vercel.
+
+For the frontend deployment, set `VITE_API_URL` to the deployed backend URL without `/api`, for example `https://your-backend.up.railway.app`.
+
+For the backend deployment, set `PORT`, `DB_HOST`, `DB_USER`, `DB_PASSWORD`, `DB_NAME`, `DB_PORT`, and `JWT_SECRET` as service environment variables.
+
 ## Security
 
 Never commit `.env` files, passwords, JWT secrets, or database credentials. Use `backend/.env.example` as the configuration template.
